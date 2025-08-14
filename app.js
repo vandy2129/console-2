@@ -1,0 +1,1 @@
+console.table({name:"vandy", surname:"seriki", email:"info@gmail.com", address:"kajola phase 1", city:"kajola-town", language:"english", age:"16-30", state:"lagos", phone:"09156783084", account:"12358107"})
